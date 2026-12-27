@@ -1,0 +1,42 @@
+RingRelay benchmark output (raw, unedited runs)
+Environment: WSL (Ubuntu), Release build
+Command: ./build/bench
+
+=== Run 1 ===
+Throughput (median of 5 runs)
+mutex            1 producer(s):    19.14 M items/s
+spsc_bounded     1 producer(s):   949.48 M items/s
+spsc_unbounded   1 producer(s):    10.12 M items/s
+mutex            4 producer(s):     9.31 M items/s
+mpsc_bounded     4 producer(s):    26.11 M items/s
+mpsc_unbounded   4 producer(s):    17.81 M items/s
+
+Latency
+mutex            round trip: median 721 ns, p99 25928 ns
+spsc_bounded     round trip: median 661 ns, p99 25468 ns
+
+=== Run 2 ===
+Throughput (median of 5 runs)
+mutex            1 producer(s):    22.10 M items/s
+spsc_bounded     1 producer(s):   905.10 M items/s
+spsc_unbounded   1 producer(s):    10.79 M items/s
+mutex            4 producer(s):    11.94 M items/s
+mpsc_bounded     4 producer(s):    27.60 M items/s
+mpsc_unbounded   4 producer(s):    22.45 M items/s
+
+Latency
+mutex            round trip: median 721 ns, p99 1603 ns
+spsc_bounded     round trip: median 661 ns, p99 1283 ns
+
+=== Run 3 ===
+Throughput (median of 5 runs)
+mutex            1 producer(s):    22.59 M items/s
+spsc_bounded     1 producer(s):   995.07 M items/s
+spsc_unbounded   1 producer(s):    11.27 M items/s
+mutex            4 producer(s):    11.84 M items/s
+mpsc_bounded     4 producer(s):    29.28 M items/s
+mpsc_unbounded   4 producer(s):    22.03 M items/s
+
+Latency
+mutex            round trip: median 701 ns, p99 1453 ns
+spsc_bounded     round trip: median 662 ns, p99 1303 ns
